@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h1 id="myheading"></h1>
+
+    <script>
+        let name = localStorage.getItem("name")
+        let age = sessionStorage.getItem("age")
+
+        console.log(name)
+
+        document.getElementById("myheading").innerHTML = `Hello ${name}, You are ${age}.`
+    </script>
+  </body>
+</html>
